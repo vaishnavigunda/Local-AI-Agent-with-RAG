@@ -20,12 +20,13 @@ pip install -r requirements.txt
 ```
 ## Process in Terminal
 `cd foldername`
-`import dataset`
--1.Windows (connect to virtual environment).\venv\Scripts\activate
--2.Install pip install -r requirements.txt
+`import dataset attendence dataset`
+1.Windows (connect to virtual environment).\venv\Scripts\activate.
+2.Install pip install -r requirements.txt.
 `download ollama`
--3.python main.py
+3.python main.py.
 `Then it downloads chrome_langchain_db folder`
--4.output
+4.output.
+
 
 
