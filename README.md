@@ -1,13 +1,15 @@
 # RAG Project
 
-This project implements a Retrieval-Augmented Generation (RAG) pipeline.
+This project implements a Retrieval-Augmented Generation (RAG) pipeline with attendance and login datasets.
 
 ## 📂 Project Structure
-- `app/` – Main application code.
-- `models/` – Model or embedding files.
-- `data/` – Input or knowledge base data.
+- `main.py` – Main script to run the pipeline.
+- `vector.py` – Vectorization/embedding code.
+- `attendance (1).csv` – Attendance dataset.
+- `login_db.csv` – Login dataset.
+- `chrome_langchain_db/` – Generated database folder created when running the app.
 - `requirements.txt` – Python dependencies.
-- `config/` – Configuration files.
+- `venv/` – Local virtual environment (not needed on deployment).
 
 ## ⚙️ Installation
 
@@ -17,16 +19,7 @@ Clone the repository and install the dependencies:
 git clone <your-repo-url>
 cd rag
 pip install -r requirements.txt
-```
-## Process in Terminal
-`cd foldername`
-`import dataset attendence dataset`
-1.Windows (connect to virtual environment).\venv\Scripts\activate.
-2.Install pip install -r requirements.txt.
-`download ollama`
-3.python main.py.
-`Then it downloads chrome_langchain_db folder`
-4.output.
+
 
 
 
